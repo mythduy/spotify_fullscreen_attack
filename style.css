@@ -1,0 +1,847 @@
+/* Global Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #f1f3f4;
+}
+
+/* --- LURE SECTION (Spotify App) --- */
+.spotify-app {
+    background-color: #121212;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.spotify-app .hidden {
+    display: none !important;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    background-color: #0f0f0f;
+    padding: 24px;
+    overflow-y: auto;
+    border-right: 1px solid #282828;
+    flex-shrink: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #1db954;
+    margin-bottom: 32px;
+    cursor: pointer;
+}
+
+.logo i {
+    font-size: 28px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    color: white;
+    background-color: #282828;
+}
+
+.nav-item.active {
+    color: #1db954;
+}
+
+.playlist-section {
+    border-top: 1px solid #282828;
+    padding-top: 16px;
+}
+
+.playlist-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: #b3b3b3;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.playlist-header i {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.playlist-header i:hover {
+    transform: scale(1.2);
+}
+
+.playlist-item {
+    padding: 8px 0;
+    color: #b3b3b3;
+    font-size: 14px;
+    cursor: pointer;
+    transition: color 0.2s;
+    border-radius: 4px;
+    padding-left: 8px;
+}
+
+.playlist-item:hover {
+    color: white;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    background: linear-gradient(180deg, #1db954 0%, #121212 200px);
+}
+
+.spotify-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+    background-color: transparent;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-btn {
+    background-color: rgba(0, 0, 0, 0.4);
+    border: none;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.upgrade-btn {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 8px 24px;
+    border-radius: 24px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.upgrade-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+}
+
+.profile-dropdown {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-item {
+    font-size: 12px;
+    padding: 4px 0;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    padding: 24px;
+    overflow: hidden;
+}
+
+.hero-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, #1db954 0%, #1ed760 50%, rgba(30, 215, 96, 0.5) 100%);
+    opacity: 0.3;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    max-width: 500px;
+}
+
+.hero-badge {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #b3b3b3;
+    margin-bottom: 8px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-artist {
+    font-size: 14px;
+    color: #b3b3b3;
+    margin-bottom: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-play,
+.btn-like {
+    border: none;
+    padding: 10px 32px;
+    border-radius: 24px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.btn-play {
+    background-color: #1db954;
+    color: white;
+}
+
+.btn-play:hover {
+    background-color: #1ed760;
+    transform: scale(1.05);
+}
+
+.btn-like {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-like:hover {
+    border-color: #1db954;
+    color: #1db954;
+}
+
+/* Content Section */
+.content-section {
+    padding: 24px;
+}
+
+.content-section h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.track-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.track-card {
+    background-color: #282828;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.track-card:hover {
+    background-color: #333333;
+}
+
+.track-image {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.track-card h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.track-card p {
+    font-size: 12px;
+    color: #b3b3b3;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* === BROWSER SPOOF SECTION === */
+#spoof {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: white;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+}
+
+#spoof.hidden {
+    display: none !important;
+}
+
+.browser-chrome {
+    display: flex;
+    flex-direction: column;
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Tab Bar */
+.tab-bar {
+    display: flex;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 8px 8px 0;
+    gap: 4px;
+    height: 40px;
+    border-bottom: 1px solid #ccc;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    border-radius: 8px 8px 0 0;
+    font-size: 12px;
+    max-width: 300px;
+    cursor: pointer;
+}
+
+.tab.active-tab {
+    background-color: white;
+    border-bottom: 1px solid white;
+    margin-bottom: -1px;
+}
+
+.tab-icon {
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+}
+
+.tab-title {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.tab-close {
+    font-size: 12px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.tab-close:hover {
+    opacity: 1;
+}
+
+.new-tab {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+    background-color: #e0e0e0;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.new-tab:hover {
+    background-color: #d0d0d0;
+}
+
+/* Toolbar */
+.toolbar {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: #f0f0f0;
+    gap: 8px;
+    border-bottom: 1px solid #ccc;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 4px;
+}
+
+.nav-buttons i {
+    font-size: 14px;
+    color: #666;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+.nav-buttons i:hover:not(.disabled) {
+    background-color: #e0e0e0;
+}
+
+.nav-buttons i.disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.omnibox {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 24px;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.omnibox-info {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: #666;
+}
+
+.secure-icon {
+    color: #4caf50;
+    font-size: 14px;
+}
+
+.domain {
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+.path {
+    color: #666;
+}
+
+.browser-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.profile-icon {
+    width: 32px;
+    height: 32px;
+    background-color: #e0e0e0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #666;
+    font-weight: bold;
+}
+
+.browser-menu i {
+    font-size: 18px;
+    color: #666;
+}
+
+/* Bookmarks Bar */
+.bookmarks-bar {
+    display: flex;
+    gap: 12px;
+    padding: 8px 16px;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 12px;
+}
+
+.bookmark {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: #666;
+    transition: color 0.2s;
+}
+
+.bookmark:hover {
+    color: #333;
+}
+
+.bookmark img {
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+}
+
+/* Viewport */
+.viewport {
+    flex: 1;
+    overflow: auto;
+    background-color: white;
+}
+
+/* Spotify Login Page */
+.spotify-login-bg {
+    min-height: 100%;
+    background: linear-gradient(135deg, #0f0f0f 0%, #1db954 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+}
+
+.login-card {
+    background-color: #282828;
+    border-radius: 12px;
+    padding: 48px 40px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.login-logo {
+    font-size: 48px;
+    color: #1db954;
+    margin-bottom: 24px;
+}
+
+.login-card h2 {
+    font-size: 32px;
+    margin-bottom: 32px;
+    color: white;
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.spotify-input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #404040;
+    border-radius: 6px;
+    background-color: #404040;
+    color: white;
+    font-size: 14px;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.spotify-input:focus {
+    outline: none;
+    border-color: #1db954;
+    background-color: #333;
+}
+
+.spotify-input::placeholder {
+    color: transparent;
+}
+
+.form-group label {
+    position: absolute;
+    left: 16px;
+    top: 12px;
+    color: #b3b3b3;
+    font-size: 14px;
+    transition: all 0.3s;
+    pointer-events: none;
+}
+
+.spotify-input:focus + label,
+.spotify-input:not(:placeholder-shown) + label {
+    top: -8px;
+    left: 12px;
+    background-color: #282828;
+    padding: 0 4px;
+    font-size: 12px;
+    color: #1db954;
+}
+
+.spotify-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1db954;
+    color: black;
+    border: none;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 16px;
+}
+
+.spotify-btn:hover {
+    background-color: #1ed760;
+}
+
+.login-extras {
+    margin-top: 16px;
+}
+
+.login-extras a {
+    color: #1db954;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.login-extras a:hover {
+    color: #1ed760;
+    text-decoration: underline;
+}
+
+.login-footer {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #404040;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.signup-link {
+    color: #1db954;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.signup-link:hover {
+    color: #1ed760;
+}
+
+/* Captured Info Section */
+#captured-info {
+    flex: 1;
+    overflow: auto;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+#captured-info.hidden {
+    display: none !important;
+}
+
+.result-card {
+    background-color: #f9f9f9;
+    border: 2px solid #1db954;
+    border-radius: 12px;
+    padding: 40px;
+    max-width: 700px;
+    box-shadow: 0 4px 16px rgba(29, 185, 84, 0.2);
+}
+
+.result-card h2 {
+    color: #1db954;
+    font-size: 28px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.result-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 32px;
+    font-size: 14px;
+}
+
+.simple-table-container {
+    margin: 32px 0;
+}
+
+.simple-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.simple-data-table tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.simple-data-table tr.spacer {
+    border: none;
+    height: 8px;
+}
+
+.simple-data-table td {
+    padding: 12px 0;
+}
+
+.label {
+    font-weight: bold;
+    color: #333;
+    width: 30%;
+}
+
+.value {
+    color: #666;
+    word-break: break-all;
+}
+
+.value.highlight-red {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+.value.mono {
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+}
+
+.value.small {
+    font-size: 12px;
+}
+
+.team-credits-simple {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 32px 0;
+}
+
+.team-credits-simple h3 {
+    color: #1db954;
+    margin-bottom: 12px;
+    font-size: 16px;
+}
+
+.team-credits-simple ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.team-credits-simple li {
+    padding: 6px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+.simple-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #1db954;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.simple-btn:hover {
+    background-color: #1ed760;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #404040;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #505050;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none !important;
+}

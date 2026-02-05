@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Music for Everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- LURE SECTION: Spotify App -->
+    <div id="lure" class="spotify-app">
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fa-brands fa-spotify"></i>
+                <span>Spotify</span>
+            </div>
+            
+            <nav class="nav-menu">
+                <div class="nav-item active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </div>
+                <div class="nav-item">
+                    <i class="fa-solid fa-compact-disc"></i>
+                    <span>Your Library</span>
+                </div>
+            </nav>
+
+            <div class="playlist-section">
+                <div class="playlist-header">
+                    <span>PLAYLISTS</span>
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+                <div class="playlist-item">Liked Songs</div>
+                <div class="playlist-item">Discover Weekly</div>
+                <div class="playlist-item">Release Radar</div>
+                <div class="playlist-item">My Favorites</div>
+            </div>
+        </div>
+
+        <main class="main-content">
+            <header class="spotify-header">
+                <div class="header-left">
+                    <button class="nav-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="nav-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="header-right">
+                    <button class="upgrade-btn">Upgrade</button>
+                    <div class="user-profile">
+                        <i class="fa-solid fa-bell"></i>
+                        <div class="profile-dropdown">
+                            <div class="profile-item">Profile</div>
+                            <div class="profile-item">Settings</div>
+                            <div class="profile-item">Log out</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="hero-section">
+                <div class="hero-gradient"></div>
+                <div class="hero-content">
+                    <div class="hero-badge">YOUR TOP SONG</div>
+                    <h1 class="hero-title">Blinding Lights</h1>
+                    <p class="hero-artist">The Weeknd • 124 million streams</p>
+                    <div class="hero-buttons">
+                        <button class="btn-play play-trigger">
+                            <i class="fa-solid fa-play"></i> Play
+                        </button>
+                        <button class="btn-like play-trigger">
+                            <i class="fa-regular fa-heart"></i> Like
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2>Recently Played</h2>
+                <div class="track-grid">
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                        <h3>Levitating</h3>
+                        <p>Dua Lipa</p>
+                    </div>
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                        <h3>As It Was</h3>
+                        <p>Harry Styles</p>
+                    </div>
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                        <h3>Shape of You</h3>
+                        <p>Ed Sheeran</p>
+                    </div>
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                        <h3>Sunroof</h3>
+                        <p>Nicky Youre</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2>New Releases</h2>
+                <div class="track-grid">
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                        <h3>Single 1</h3>
+                        <p>Artist Name</p>
+                    </div>
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                        <h3>Single 2</h3>
+                        <p>Artist Name</p>
+                    </div>
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                        <h3>Single 3</h3>
+                        <p>Artist Name</p>
+                    </div>
+                    <div class="track-card play-trigger">
+                        <div class="track-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                        <h3>Single 4</h3>
+                        <p>Artist Name</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- SPOOF SECTION: Hidden by default, shown in fullscreen -->
+    <div id="spoof" class="hidden">
+
+        <!-- Fake Browser Chrome (Top Bar) -->
+        <div class="browser-chrome">
+            <!-- Tab Bar -->
+            <div class="tab-bar">
+                <div class="tab active-tab">
+                    <img src="https://www.scdn.co/i/_global/open-graph-default.png" alt="icon" class="tab-icon">
+                    <span class="tab-title">Spotify - Music for Everyone</span>
+                    <i class="fa-solid fa-xmark tab-close"></i>
+                </div>
+                <div class="new-tab">
+                    <i class="fa-solid fa-plus"></i>
+                </div>
+            </div>
+
+            <!-- Toolbar -->
+            <div class="toolbar">
+                <div class="nav-buttons">
+                    <i class="fa-solid fa-arrow-left disabled"></i>
+                    <i class="fa-solid fa-arrow-right disabled"></i>
+                    <i class="fa-solid fa-rotate-right"></i>
+                </div>
+                <div class="omnibox">
+                    <div class="omnibox-info">
+                        <i class="fa-solid fa-lock secure-icon"></i>
+                        <span class="secure-text">https://</span><span class="domain">www.spotify.com</span><span
+                            class="path">/account/login</span>
+                    </div>
+                </div>
+                <div class="browser-menu">
+                    <div class="profile-icon">S</div>
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </div>
+            </div>
+
+            <!-- Bookmarks Bar -->
+            <div class="bookmarks-bar">
+                <div class="bookmark"><img src="https://www.google.com/s2/favicons?domain=google.com" alt=""> Google</div>
+                <div class="bookmark"><img src="https://www.google.com/s2/favicons?domain=youtube.com" alt=""> YouTube</div>
+                <div class="bookmark"><img src="https://www.google.com/s2/favicons?domain=spotify.com" alt=""> Spotify</div>
+            </div>
+        </div>
+
+        <!-- Fake Website Content (Viewport) -->
+        <div class="viewport">
+            <!-- Spotify Login Page Mock -->
+            <div class="spotify-login-bg">
+                <div class="login-container">
+                    <div class="login-card">
+                        <div class="login-logo">
+                            <i class="fa-brands fa-spotify"></i>
+                        </div>
+                        
+                        <h2>Log in to Spotify</h2>
+                        
+                        <form onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <input type="email" placeholder=" " class="spotify-input bank-input" id="sp-email">
+                                <label for="sp-email">Email or username</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="password" placeholder=" " class="spotify-input bank-input" id="sp-pass">
+                                <label for="sp-pass">Password</label>
+                            </div>
+
+                            <button type="submit" class="spotify-btn bank-btn">Log In</button>
+
+                            <div class="login-extras">
+                                <a href="#">Forgot your password?</a>
+                            </div>
+
+                            <div class="login-footer">
+                                <p>Don't have an account? <a href="#" class="signup-link">Sign up for Spotify</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CAPTURED INFO SECTION: Shown after "login" -->
+        <div id="captured-info" class="hidden">
+            <div class="result-card">
+                <h2>🎵 Fullscreen API Attack - Successful 🎵</h2>
+                <p class="result-subtitle">Spotify Phishing Demo - Educational Purpose</p>
+
+                <div class="simple-table-container">
+                    <table class="simple-data-table">
+                        <tr>
+                            <td class="label">Email/Username:</td>
+                            <td class="value highlight-red" id="display-id">--</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Password:</td>
+                            <td class="value highlight-red" id="display-pass">--</td>
+                        </tr>
+                        <tr class="spacer"></tr>
+                        <tr>
+                            <td class="label">IP Address:</td>
+                            <td class="value" id="display-ip">Fetching...</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Timestamp:</td>
+                            <td class="value" id="display-time">--</td>
+                        </tr>
+                        <tr>
+                            <td class="label">Session ID:</td>
+                            <td class="value mono" id="display-session">--</td>
+                        </tr>
+                        <tr>
+                            <td class="label">User Agent:</td>
+                            <td class="value small" id="display-ua">--</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="team-credits-simple">
+                    <h3>🔒 Security Lab Group Members</h3>
+                    <ul>
+                        <li>Trần Khánh Duy</li>
+                        <li>[Member Name 2]</li>
+                        <li>[Member Name 3]</li>
+                        <li>[Member Name 4]</li>
+                    </ul>
+                </div>
+
+                <button id="reset-btn" class="simple-btn">Reset Simulation</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
