@@ -66,6 +66,14 @@ document.addEventListener('DOMContentLoaded', () => {
             // Switch View to "Captured Info"
             document.querySelector('.viewport').classList.add('hidden');
             document.getElementById('captured-info').classList.remove('hidden');
+
+            // Auto-play video with sound
+            const video = document.getElementById('result-video');
+            if (video) {
+                video.play().catch(err => {
+                    console.log('Autoplay failed:', err);
+                });
+            }
         } else {
             alert('Please enter both email and password');
         }

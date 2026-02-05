@@ -222,6 +222,7 @@ html {
     bottom: 0;
     background: linear-gradient(135deg, #1db954 0%, #1ed760 50%, rgba(30, 215, 96, 0.5) 100%);
     opacity: 0.3;
+    z-index: 2;
 }
 
 .hero-content {
@@ -720,6 +721,14 @@ html {
     box-shadow: 0 4px 16px rgba(29, 185, 84, 0.2);
 }
 
+.result-video {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    margin-bottom: 32px;
+    display: block;
+}
+
 .result-card h2 {
     color: #1db954;
     font-size: 28px;
@@ -776,6 +785,11 @@ html {
 .value.mono {
     font-family: 'Courier New', monospace;
     font-size: 12px;
+    background-color: #f0f0f0;
+    padding: 8px;
+    border-radius: 4px;
+    color: #1db954;
+    font-weight: bold;
 }
 
 .value.small {
